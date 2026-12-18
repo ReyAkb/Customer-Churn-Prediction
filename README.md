@@ -121,16 +121,3 @@ Update the CSV path in the data-loading cell if necessary:
 ```python
 telco = pd.read_csv('../data/telco_churn.csv')
 ```
-
----
-
-## Repository Structure
-
-```text
-customer-churn-prediction/
-├── README.md
-├── data/
-│   └── telco_churn.csv
-└── notebook/
-    └── telco_churn_prediction.ipynb
-```
