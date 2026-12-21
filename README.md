@@ -26,7 +26,7 @@ This project builds and evaluates machine-learning classification models to pred
 
 **Selected model:** AdaBoost was selected as the final model based on the project's business priority of identifying customers who are likely to churn rather than maximizing raw accuracy. It achieved an AUC of 0.85 and recall of 0.76, providing a strong tradeoff between identifying churners and limiting false positives.
 
-Gaussian Naive Bayes achieved higher recall (0.85), so AdaBoost was not selected because it had the highest recall. The selection reflects the project's emphasis on considering multiple evaluation metrics and the business tradeoff between false negatives and false positives.
+Gaussian Naive Bayes had higher recall (0.85), but AdaBoost gave a better balance of recall (0.76) and AUC (0.85) while keeping false positives lower, so I selected it. The selection reflects the project's emphasis on considering multiple evaluation metrics and the business tradeoff between false negatives and false positives.
 
 ---
 
